@@ -1,6 +1,6 @@
 ## 📌 **Descrição do Repositório**
 
-Este repositório foi criado para as atividades da disciplina Aprendizado de Máquina Não-Supervisionado
+Este repositório foi criado para as atividades da disciplina **Aprendizado de Máquina Não-Supervisionado**.
 
 ---
 
@@ -37,17 +37,35 @@ Você deve ver `(venv)` no começo do terminal.
 
 ---
 
+# 🧠 **Selecionar o Kernel no VSCode**
+
+Para rodar corretamente os notebooks:
+
+1. Abra o arquivo `.ipynb`
+2. No canto superior direito, clique em **Selecionar Kernel**
+3. Escolha a opção que contém `venv` no nome, por exemplo:
+
+   ```
+   venv(Python {versão}) 
+   ```
+
+Isso garante que o notebook use o ambiente virtual com as dependências instaladas.
+
+---
+
 # 📦 **Instalar dependências**
 
-Com o ambiente ativado, rode:
+Com o ambiente ativado:
 
 ```bash
 pip install -r requirements.txt
 ```
 
+---
+
 # 🧹 **Atualizando dependências**
 
-Para atualizar e registrar novas libs instaladas:
+Após instalar novas bibliotecas:
 
 ```bash
 pip freeze > requirements.txt
